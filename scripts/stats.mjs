@@ -61,9 +61,9 @@ const fmt = (n) => n.toLocaleString('en-US');
 const width = 480;
 const barWidth = width - 48;
 const counts = [
-  ['Contributions (1y)', c.contributionCalendar.totalContributions],
-  ['Commits (1y)', c.totalCommitContributions],
-  ['Pull requests (1y)', c.totalPullRequestContributions],
+  ['Contributions', c.contributionCalendar.totalContributions],
+  ['Commits', c.totalCommitContributions],
+  ['Pull requests', c.totalPullRequestContributions],
   ['Repositories', repositories.totalCount],
 ];
 
