@@ -14,8 +14,8 @@ React / Hono on Cloudflare Workers / Supabase / Drizzle（[公開中のアプリ
 Kotlin（外部ライブラリなし）
 
 **[new-release-info](https://github.com/tkdev106/new-release-info)**\
-登録したアーティストの新譜を通知する Android アプリ。よく聴くアーティストは再生履歴から自動で拾う。\
-Kotlin / Jetpack Glance
+登録したアーティストの新譜を通知する Android アプリ。よく聴くアーティストは再生履歴から自動で拾う。登録したアーティストをもとに、好みに合いそうなアーティストを Gemini が提案する機能もあり、提案された名前は Apple のカタログで実在を確かめてから表示している。\
+Kotlin / Jetpack Glance / Cloudflare Workers
 
 ### 使っている技術
 
