@@ -6,7 +6,7 @@
 ### 作っているもの
 
 **[fridge-to-meal](https://github.com/tkdev106/fridge-to-meal)**\
-冷蔵庫にある食材から、今日作れる献立を LLM が提案してくれる Web アプリ。期限が近い食材から優先して使い、家族と冷蔵庫を共有することもできる。LLM の出力は TypeSafe AI の Jev で評価し、すでにある献立と実質的に同じものや、似たような献立が並ぶのを防いでいる。\
+冷蔵庫にある食材から、今日作れる献立を AI が提案してくれる Web アプリ。期限が近い食材から優先して使い、家族と冷蔵庫を共有することもできる。AI の出力は TypeSafe AI の Jev で評価し、すでにある献立と実質的に同じものや、似たような献立が並ぶのを防いでいる。\
 React / Hono on Cloudflare Workers / Supabase / Drizzle（[公開中のアプリ](https://fridge-to-meal.tkdev106.workers.dev)）
 
 **[my-android-launcher](https://github.com/tkdev106/my-android-launcher)**\
@@ -14,7 +14,7 @@ React / Hono on Cloudflare Workers / Supabase / Drizzle（[公開中のアプリ
 Kotlin（外部ライブラリなし）
 
 **[new-release-info](https://github.com/tkdev106/new-release-info)**\
-登録したアーティストの新譜を通知する Android アプリ。よく聴くアーティストは再生履歴から自動で拾う。登録したアーティストをもとに、好みに合いそうなアーティストを Gemini が提案する機能もあり、提案された名前は Apple のカタログで実在を確かめてから表示している。\
+登録したアーティストの新譜を通知する Android アプリ。よく聴くアーティストは再生履歴から自動で拾う。登録したアーティストをもとに、好みに合いそうなアーティストを AI が提案する機能もあり、提案された名前は Apple のカタログで実在を確かめてから表示している。\
 Kotlin / Jetpack Glance / Cloudflare Workers
 
 ### 使っている技術
