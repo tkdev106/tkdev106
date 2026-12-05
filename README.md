@@ -6,7 +6,7 @@
 ### 作っているもの
 
 **[fridge-to-meal](https://github.com/tkdev106/fridge-to-meal)**\
-冷蔵庫にある食材から、今日作れる献立を Gemini が提案してくれる Web アプリ。期限が近い食材から優先して使い、家族と冷蔵庫を共有することもできる。LLM の出力は TypeSafe AI の Jev で評価し、すでにある献立と実質的に同じものや、似たような献立が並ぶのを防いでいる。\
+冷蔵庫にある食材から、今日作れる献立を LLM が提案してくれる Web アプリ。期限が近い食材から優先して使い、家族と冷蔵庫を共有することもできる。LLM の出力は TypeSafe AI の Jev で評価し、すでにある献立と実質的に同じものや、似たような献立が並ぶのを防いでいる。\
 React / Hono on Cloudflare Workers / Supabase / Drizzle（[公開中のアプリ](https://fridge-to-meal.tkdev106.workers.dev)）
 
 **[my-android-launcher](https://github.com/tkdev106/my-android-launcher)**\
