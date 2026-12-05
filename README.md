@@ -17,8 +17,12 @@ Kotlin（外部ライブラリなし）
 登録したアーティストの新譜を通知する Android アプリ。よく聴くアーティストは再生履歴から自動で拾う。\
 Kotlin / Jetpack Glance
 
-### よく使う技術
+### 使っている技術
 
-TypeScript, React, Hono, Cloudflare Workers, Supabase (Postgres), Kotlin, Android
+**業務**\
+TypeScript, NestJS, GraphQL, PostgreSQL, Google Cloud, Terraform, Datadog, GitHub Actions, React
+
+**個人開発**\
+TypeScript, React, Hono, Cloudflare Workers, Supabase (Postgres), Drizzle, Gemini, Kotlin, Android
 
 <img src="./stats.svg" alt="GitHub stats" width="480">
