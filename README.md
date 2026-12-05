@@ -20,9 +20,9 @@ Kotlin / Jetpack Glance
 ### 使っている技術
 
 **業務**\
-TypeScript, NestJS, GraphQL, PostgreSQL, Google Cloud, Terraform, Datadog, GitHub Actions, React
+TypeScript, NestJS, GraphQL, PostgreSQL, Google Cloud, Gemini Enterprise Agent Platform, Terraform, Datadog, GitHub Actions, React
 
-**個人開発**\
-TypeScript, React, Hono, Cloudflare Workers, Supabase (Postgres), Drizzle, Gemini, Kotlin, Android
+**個人開発のみ**\
+Hono, Cloudflare Workers, Supabase, Drizzle, Kotlin, Android
 
 <img src="./stats.svg" alt="GitHub stats" width="480">
